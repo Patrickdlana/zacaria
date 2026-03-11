@@ -1,0 +1,5 @@
+{
+  "name": "Linguiçaria Zacaria",
+  "description": "Tradição em embutidos artesanais de Gramado desde 1971. Salami, linguiças e produtos coloniais da Serra Gaúcha.",
+  "requestFramePermissions": ["geolocation"]
+}

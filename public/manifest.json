@@ -1,0 +1,22 @@
+{
+  "name": "Linguiçaria Zacaria",
+  "short_name": "Zacaria",
+  "description": "Tradição em embutidos artesanais de Gramado desde 1971.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfaf1",
+  "theme_color": "#581818",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
